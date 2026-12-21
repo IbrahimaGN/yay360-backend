@@ -1,0 +1,71 @@
+
+> yay360-web@1.0.0 test:couverture
+> ng test --watch=false --coverage --coverage-reporters=lcov --coverage-reporters=text-summary
+
+The 'buildTarget' is configured to use '@angular-devkit/build-angular:application', which is not supported. The 'unit-test' builder is designed to work with '@angular/build:application' or '@angular/build:ng-packagr'. Unexpected behavior or build failures may occur.
+❯ Building...
+✔ Building...
+Initial chunk files                                                  | Names                                                             |  Raw size
+spec-app-features-navigations-apres-succes.js                        | spec-app-features-navigations-apres-succes                        | 159.25 kB | 
+spec-app-features-famille-suivi-prenatal-suivi-prenatal.component.js | spec-app-features-famille-suivi-prenatal-suivi-prenatal.component | 148.83 kB | 
+spec-app-features-grossesses-detail-grossesse-detail.component.js    | spec-app-features-grossesses-detail-grossesse-detail.component    | 132.81 kB | 
+spec-app-features-rendez-vous-rendez-vous-liste.component.js         | spec-app-features-rendez-vous-rendez-vous-liste.component         | 100.09 kB | 
+spec-app-features-alertes-alertes-liste.component.js                 | spec-app-features-alertes-alertes-liste.component                 |  86.61 kB | 
+spec-app-shared-components-shell-shell.component.js                  | spec-app-shared-components-shell-shell.component                  |  55.38 kB | 
+styles.css                                                           | styles                                                            |  36.97 kB | 
+chunk-4VHTQJVZ.js                                                    | -                                                                 |  28.32 kB | 
+chunk-SR3TFZ33.js                                                    | -                                                                 |  25.26 kB | 
+chunk-OZMZHEES.js                                                    | -                                                                 |  24.74 kB | 
+chunk-T6R4DEG6.js                                                    | -                                                                 |  22.07 kB | 
+chunk-UXIWTMCI.js                                                    | -                                                                 |  11.12 kB | 
+chunk-VIOF5TIF.js                                                    | -                                                                 |   8.10 kB | 
+spec-app-core-services-contrat-api.js                                | spec-app-core-services-contrat-api                                |   7.38 kB | 
+chunk-P5N3JBQ6.js                                                    | -                                                                 |   5.73 kB | 
+spec-app-features-auth-login-login.component.js                      | spec-app-features-auth-login-login.component                      |   5.39 kB | 
+spec-app-core-interceptors-auth.interceptor.js                       | spec-app-core-interceptors-auth.interceptor                       |   5.26 kB | 
+chunk-4VJUBS5F.js                                                    | -                                                                 |   5.16 kB | 
+chunk-RSTWSNOR.js                                                    | -                                                                 |   4.75 kB | 
+chunk-ZCYLICGB.js                                                    | -                                                                 |   4.59 kB | 
+chunk-5ZEWDKDH.js                                                    | -                                                                 |   4.39 kB | 
+spec-app-core-guards-auth.guard.js                                   | spec-app-core-guards-auth.guard                                   |   3.71 kB | 
+spec-app-core-services-auth.service.js                               | spec-app-core-services-auth.service                               |   3.23 kB | 
+spec-app-core-validators-validateurs.js                              | spec-app-core-validators-validateurs                              |   2.76 kB | 
+spec-app-features-auth-login-login-retour.js                         | spec-app-features-auth-login-login-retour                         |   2.51 kB | 
+chunk-IC7SEIRZ.js                                                    | -                                                                 |   1.95 kB | 
+chunk-2ZCHOPA3.js                                                    | -                                                                 |   1.79 kB | 
+spec-app-core-utils-message-erreur.js                                | spec-app-core-utils-message-erreur                                |   1.68 kB | 
+chunk-5SYZV6EJ.js                                                    | -                                                                 |   1.52 kB | 
+chunk-UE4C2FAC.js                                                    | -                                                                 |   1.51 kB | 
+init-testbed.js                                                      | init-testbed                                                      |   1.27 kB | 
+spec-app-core-utils-affichage.js                                     | spec-app-core-utils-affichage                                     |   1.19 kB | 
+vitest-mock-patch.js                                                 | vitest-mock-patch                                                 | 974 bytes | 
+chunk-UMX76LOT.js                                                    | -                                                                 | 844 bytes | 
+chunk-BYWSAUH6.js                                                    | -                                                                 | 803 bytes | 
+chunk-VK67QWMO.js                                                    | -                                                                 | 776 bytes | 
+setup-test-setup.js                                                  | setup-test-setup                                                  | 596 bytes | 
+chunk-K22B5LY3.js                                                    | -                                                                 | 428 bytes | 
+chunk-HAOC6RNH.js                                                    | -                                                                 | 183 bytes | 
+polyfills.js                                                         | polyfills                                                         | 121 bytes | 
+
+                                                                     | Initial total                                                     | 910.03 kB
+
+Application bundle generation complete. [15.283 seconds] - 2026-11-16T23:21:28.008Z
+
+
+ RUN  v4.1.12 C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-web
+      Coverage enabled with v8
+
+
+ Test Files  15 passed (15)
+      Tests  111 passed (111)
+   Start at  23:21:31
+   Duration  20.51s (transform 6.45s, setup 33.04s, import 17.90s, tests 24.29s, environment 131.76s)
+
+ % Coverage report from v8
+
+=============================== Coverage summary ===============================
+Statements   : 62.82% ( 2765/4401 )
+Branches     : 67.44% ( 924/1370 )
+Functions    : 50.54% ( 276/546 )
+Lines        : 70.29% ( 1770/2518 )
+================================================================================

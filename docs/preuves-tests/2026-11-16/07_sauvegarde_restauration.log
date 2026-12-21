@@ -1,0 +1,11 @@
+2026-11-16 23:42:48 UTC
+1. Sauvegarde : pg_dump -Fc de la base yay360
+   taille : 59842 octets
+2. Restauration dans une base vide yay360_restauration
+   pg_restore : OK
+   durée : 1817 ms
+3. Comparaison du nombre de lignes par table
+   origine   : alertes_medicales=11 codes_verification=2 conseils_grossesse=8 consultations=22 etablissement_professionnels=12 etablissements_sante=5 etapes_grossesse=40 flyway_schema_history=7 grossesses=12 invitations_conjoint=0 jetons_rafraichissement=1 notifications=48 rendez_vous=42 utilisateurs=34
+   restaurée : alertes_medicales=11 codes_verification=2 conseils_grossesse=8 consultations=22 etablissement_professionnels=12 etablissements_sante=5 etapes_grossesse=40 flyway_schema_history=7 grossesses=12 invitations_conjoint=0 jetons_rafraichissement=1 notifications=48 rendez_vous=42 utilisateurs=34
+   RÉSULTAT : identiques (14 tables)
+4. Base restaurée et fichier de sauvegarde supprimés

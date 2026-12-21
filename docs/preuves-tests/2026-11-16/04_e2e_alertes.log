@@ -1,0 +1,37 @@
+2026-11-16 23:41:57 UTC
+commit 8cd0053
+== 1. Patiente : Awa Ndiaye
+OK  | connexion awa.ndiaye.demo@yay360.sn | HTTP 200, rôle FEMME_ENCEINTE
+OK  | grossesse en cours | id 1, 26 SA, à risque : True
+OK  | plan des 8 contacts OMS | HTTP 200, clés ['grossesseId', 'semaineActuelle', 'contacts', 'nombreRealises', 'nombreEnRetard', 'reference']
+== 2. Signalement d'un symptôme
+OK  | alerte créée | HTTP 201
+      niveau : URGENT | statut : NOUVELLE
+      recommandation : Consultez en urgence un professionnel de santé ou rendez-vous immédiatement à l'établissement de santé le plus proche.
+      règle : Niveau de base pour « MAUX_DE_TETE_INTENSES » : ELEVE.
+      règle : Signe d'alerte de prééclampsie après 20 SA (25 SA) : passage en URGENT.
+      avertissement : Ces recommandations ne remplacent jamais l'avis d'un professionnel de santé.
+OK  | symptôme inconnu refusé | HTTP 400
+== 3. Sage-femme du même établissement : Ndèye Fatou Diop
+OK  | connexion ndeye.fatou.diop.demo@yay360.sn | HTTP 200, rôle SAGE_FEMME
+OK  | l'alerte apparaît dans sa liste | HTTP 200
+OK  | prise en charge | HTTP 200, statut PRISE_EN_CHARGE
+== 4. Cloisonnement : sage-femme d'un autre établissement (Astou Cissé)
+OK  | connexion astou.cisse.demo@yay360.sn | HTTP 200, rôle SAGE_FEMME
+OK  | accès refusé à l'alerte d'une autre structure | HTTP 403
+== 5. Médecin : Mamadou Diallo résout l'alerte
+OK  | connexion mamadou.diallo.demo@yay360.sn | HTTP 200, rôle MEDECIN
+OK  | résolution sans observations refusée | HTTP 400
+OK  | résolution avec observations | HTTP 200, statut RESOLUE
+== 6. Retour côté patiente
+OK  | la patiente voit son alerte résolue | statut RESOLUE
+OK  | prise en charge et résolution attribuées aux bons soignants | prise en charge : Ndèye Fatou DIOP, résolue par : Mamadou DIALLO
+== 7. Conjoint : Ibrahima Fall
+OK  | connexion ibrahima.fall.demo@yay360.sn | HTTP 200, rôle CONJOINT
+OK  | le conjoint suit la grossesse de sa compagne | HTTP 200
+OK  | le conjoint ne peut pas déclarer de grossesse (requête valide) | HTTP 403
+OK  | le conjoint n'accède pas à la liste des soignants | HTTP 403
+== 8. Sans jeton
+OK  | requête anonyme refusée | HTTP 401
+
+Bilan : 20/20 vérifications réussies

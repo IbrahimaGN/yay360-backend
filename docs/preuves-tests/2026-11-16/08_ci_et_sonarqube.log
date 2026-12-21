@@ -1,0 +1,20 @@
+2026-11-16 23:42:56 UTC
+== Dernière CI backend sur main : https://github.com/IbrahimaGN/yay360-backend/actions/runs/43326519081
+   Compilation et tests unitaires : success ( 2026-11-12T23:10:43Z )
+   Tests d'intégration (PostgreSQL) : success ( 2026-11-12T23:11:32Z )
+   Construction de l'image Docker : success ( 2026-11-12T23:12:17Z )
+   Qualité du code (SonarQube Cloud) : success ( 2026-11-12T23:12:00Z )
+== SonarQube Cloud yay360-backend (branche main)
+   porte de qualité : OK
+   {'coverage': '58.9', 'bugs': '0', 'duplicated_lines_density': '0.0', 'code_smells': '0', 'security_rating': '1.0', 'vulnerabilities': '0'}
+== SonarQube Cloud yay360-web (branche main)
+   porte de qualité : OK
+   {'coverage': '62.0', 'bugs': '0', 'duplicated_lines_density': '0.1', 'code_smells': '0', 'security_rating': '1.0', 'vulnerabilities': '0'}
+== SonarQube Cloud yay360-mobile (branche main)
+   porte de qualité : OK
+   {'coverage': '45.5', 'bugs': '0', 'duplicated_lines_density': '0.0', 'code_smells': '2', 'security_rating': '3.0', 'vulnerabilities': '2'}
+== Problèmes ouverts du mobile
+   CODE_SMELL dart:S7112 lib/screens/family_screen.dart ligne 134
+   CODE_SMELL dart:S7112 lib/screens/family_screen.dart ligne 135
+   VULNERABILITY kotlin:S7204 android/app/build.gradle.kts ligne 29
+   VULNERABILITY xml:S5332 android/app/src/main/AndroidManifest.xml ligne 3
