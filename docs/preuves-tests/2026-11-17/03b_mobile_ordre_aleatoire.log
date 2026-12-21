@@ -1,0 +1,8 @@
+2026-11-17 09:01:19 UTC
+Branche main, commit b1ea53c : trois exécutions dans un ordre aléatoire
+Shuffling test order with --test-randomize-ordering-seed=1910896684
+00:11 +60: All tests passed!
+Shuffling test order with --test-randomize-ordering-seed=2464662624
+00:11 +60: All tests passed!
+Shuffling test order with --test-randomize-ordering-seed=4226486218
+00:09 +60: All tests passed!

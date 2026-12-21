@@ -1,0 +1,47 @@
+2026-11-18 18:33:51 UTC (heure de Dakar identique)
+== Version de l'API en ligne
+{"app":{"version":"c88d5c40a7d196346e8d5ebe9630fc7caf8938d0"}}
+== Tests après déploiement de l'API (mêmes contrôles que cd.yml)
+Santé : {"status":"UP","groups":["liveness","readiness"]}
+Route protégée sans jeton : HTTP 401
+Connexion invalide : HTTP 401
+Swagger en production : HTTP 404
+== Tests après déploiement du web (mêmes contrôles que cd.yml)
+/ : HTTP 200
+/connexion : HTTP 200
+/app/ : HTTP 200
+/app/manifest.json : HTTP 200
+/api/actuator/health : HTTP 200
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-i
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Frame-Options: DENY
+== Certificat HTTPS de https://yay360.duckdns.org
+issuer=C=US, O=Let's Encrypt, CN=YR1
+notAfter=Feb 10 22:49:25 2027 GMT
+== Résolution DNS
+yay360.duckdns.org -> 216.198.79.1 (enregistrement A vers Vercel)
+== Dernière CD yay360-backend : https://github.com/IbrahimaGN/yay360-backend/actions/runs/43326846655
+   commit c88d5c40a7d196346e8d5ebe9630fc7caf8938d0 | workflow_run | success | 2026-11-12T23:12:22Z
+   job : Publier l'image sur GHCR : success
+   job : Déployer en production (Render) : success
+      - Vérifier la version demandée : success
+      - Demander le déploiement à Render : success
+      - Vérifier la version en ligne : success
+      - Tests après déploiement : success
+== Dernière CD yay360-web : https://github.com/IbrahimaGN/yay360-web/actions/runs/43339661751
+   commit c089ffc7a2696d270c6c92d557596cea49240115 | workflow_run | success | 2026-11-13T00:45:58Z
+   job : Déployer en production (Vercel) : success
+      - Run npm install --global --ignore-scripts vercel@64.7.0 : success
+      - Récupérer la configuration du projet Vercel : success
+      - Construire la PWA : success
+      - Construire : success
+      - Publier en production : success
+      - Tests après déploiement : success
+== Dernière CD yay360-mobile : https://github.com/IbrahimaGN/yay360-mobile/actions/runs/44051359580
+   commit b1ea53cecc8d7a876048854aa3757cfbe64a480c | workflow_run | success | 2026-11-17T08:58:51Z
+   job : Publier l'APK (Release GitHub) : success
+      - Vérifier la configuration : success
+      - Run flutter pub get --enforce-lockfile : success
+      - Construire l'APK de production : success
+      - Publier la Release : success
+   validation : approved par IbrahimaGN le production

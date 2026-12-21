@@ -1,0 +1,18 @@
+2026-11-17 09:00:31 UTC
+== CI mobile, commit b726054 (branche initial)
+   Analyse et tests : success
+   Version Web : success
+   APK Android : success
+   Qualité du code (SonarQube Cloud) : success
+== SonarQube Cloud, demande de fusion n° 9
+   porte : OK
+   new_reliability_rating 1 (seuil 1 )
+   new_security_rating 1 (seuil 1 )
+   new_maintainability_rating 1 (seuil 1 )
+   new_coverage 93.8 (seuil 80 )
+   new_duplicated_lines_density 0.0 (seuil 3 )
+   new_security_hotspots_reviewed 100.0 (seuil 100 )
+== SonarQube Cloud, branche main après fusion (commit b1ea53c)
+   porte : OK
+   {'coverage': '85.0', 'bugs': '0', 'duplicated_lines_density': '0.0', 'code_smells': '0', 'security_rating': '1.0', 'vulnerabilities': '0'}
+   problèmes ouverts : 0

@@ -1,0 +1,52 @@
+2026-11-16 23:41:18 UTC
+commit 9d24671
+00:00 +0: loading C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/api_base_url_test.dart
+00:00 +0: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/api_base_url_test.dart: la PWA vise le relais /api du site qui l’héberge
+00:00 +1: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:00 +2: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:00 +3: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:06 +4: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:06 +5: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:06 +6: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:06 +7: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: accueil : connexion par téléphone, onglet e-mail et invitation du conjoint
+00:07 +8: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/dossier_pdf_test.dart: la patiente partage son dossier PDF
+00:07 +9: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/formulaires_modaux_test.dart: le formulaire de rendez-vous s’affiche dans une feuille modale
+00:08 +10: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/formulaires_modaux_test.dart: le formulaire de rendez-vous s’affiche dans une feuille modale
+00:10 +11: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/formulaires_modaux_test.dart: le formulaire de rendez-vous s’affiche dans une feuille modale
+00:11 +12: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: nouveau numéro : inscription, code reçu par e-mail, puis PIN (refus d’un PIN trop simple)
+00:12 +13: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: nouveau numéro : inscription, code reçu par e-mail, puis PIN (refus d’un PIN trop simple)
+00:13 +14: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: nouveau numéro : inscription, code reçu par e-mail, puis PIN (refus d’un PIN trop simple)
+00:13 +15: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: nouveau numéro : inscription, code reçu par e-mail, puis PIN (refus d’un PIN trop simple)
+00:14 +16: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: nouveau numéro : inscription, code reçu par e-mail, puis PIN (refus d’un PIN trop simple)
+
+Warning: A call to tap() with finder "Found 1 widget with text "Date de naissance": [
+  Text("Date de naissance", textAlign: start, overflow: ellipsis, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery, _ScrollableScope]),
+]" derived an Offset (Offset(371.8, 185.5)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderParagraph#f2740 relayoutBoundary=up29
+The hit test result at that offset is: HitTestResult(RenderEditable#d7577@Offset(140.3, 4.0), _RenderSizeChangedWithCallback#62f5e@Offset(140.3, 4.0), RenderSemanticsAnnotations#31b7b@Offset(140.3, 4.0), RenderLeaderLayer#bf9c8@Offset(140.3, 4.0), RenderIgnorePointer#d340b@Offset(140.3, 4.0), RenderSemanticsAnnotations#4ee1b@Offset(140.3, 4.0), RenderPointerListener#ebb0f@Offset(140.3, 4.0), RenderPointerListener#67d2e@Offset(140.3, 4.0), RenderMouseRegion#01a22@Offset(140.3, 4.0), RenderTapRegion#ff691@Offset(140.3, 4.0), _RenderCompositionCallback#78b41@Offset(140.3, 4.0), RenderRepaintBoundary#65b82@Offset(140.3, 4.0), _RenderDecoration#d62f7@Offset(192.3, 28.0), RenderSemanticsAnnotations#4b0cc@Offset(192.3, 28.0), RenderPointerListener#65aaa@Offset(192.3, 28.0), RenderSemanticsAnnotations#f0c4f@Offset(192.3, 28.0), RenderIgnorePointer#fbec4@Offset(192.3, 28.0), RenderTapRegion#8ecd9@Offset(192.3, 28.0), RenderMouseRegion#64780@Offset(192.3, 28.0), RenderSemanticsAnnotations#afda8@Offset(192.3, 28.0), RenderFlex#b5945@Offset(192.3, 308.0), RenderSemanticsAnnotations#0f475@Offset(192.3, 308.0), RenderPadding#0530f@Offset(211.8, 327.5), RenderDecoratedBox#c96a2@Offset(211.8, 327.5), RenderFlex#1d911@Offset(211.8, 662.5), RenderConstrainedBox#2b420@Offset(211.8, 662.5), RenderPadding#85d44@Offset(231.8, 674.5), _RenderSingleChildViewport#f7861@Offset(231.8, 185.5), RenderIgnorePointer#a3ddd@Offset(231.8, 185.5), RenderSemanticsAnnotations#ced98@Offset(231.8, 185.5), RenderPointerListener#ea99e@Offset(231.8, 185.5), RenderSemanticsGestureHandler#81c7e@Offset(231.8, 185.5), RenderPointerListener#6abf7@Offset(231.8, 185.5), _RenderScrollSemantics#68953@Offset(231.8, 185.5), RenderClipRect#59406@Offset(231.8, 185.5), RenderPositionedBox#bb8b5@Offset(371.8, 185.5), RenderPadding#a4eb8@Offset(371.8, 185.5), RenderCustomMultiChildLayoutBox#7f8a5@Offset(371.8, 185.5), _RenderInkFeatures#daaff@Offset(371.8, 185.5), RenderPhysicalModel#f1cc4@Offset(371.8, 185.5), RenderSemanticsAnnotations#08948@Offset(371.8, 185.5), RenderRepaintBoundary#a8e50@Offset(371.8, 185.5), RenderIgnorePointer#3af94@Offset(371.8, 185.5), RenderAnimatedOpacity#32e31@Offset(371.8, 185.5), RenderAnimatedOpacity#3aa82@Offset(371.8, 185.5), _RenderColoredBox#9ce1a@Offset(371.8, 185.5), RenderAnimatedOpacity#26c21@Offset(371.8, 185.5), RenderIgnorePointer#b8ac3@Offset(371.8, 185.5), RenderAnimatedOpacity#519be@Offset(371.8, 185.5), RenderRepaintBoundary#b31a6@Offset(371.8, 185.5), RenderSemanticsAnnotations#de9a8@Offset(371.8, 185.5), RenderOffstage#c483d@Offset(371.8, 185.5), RenderSemanticsAnnotations#d2c49@Offset(371.8, 185.5), _RenderTheater#6bb29@Offset(371.8, 185.5), RenderAbsorbPointer#d9eaf@Offset(371.8, 185.5), RenderPointerListener#afba4@Offset(371.8, 185.5), RenderSemanticsAnnotations#459cd@Offset(371.8, 185.5), RenderCustomPaint#a99b2@Offset(371.8, 185.5), RenderSemanticsAnnotations#7fd18@Offset(371.8, 185.5), RenderSemanticsAnnotations#9c207@Offset(371.8, 185.5), RenderSemanticsAnnotations#49bca@Offset(371.8, 185.5), RenderTapRegionSurface#19032@Offset(371.8, 185.5), RenderSemanticsAnnotations#9ffc2@Offset(371.8, 185.5), RenderSemanticsAnnotations#3cacd@Offset(371.8, 185.5), HitTestEntry<HitTestTarget>#cc57e(_ReusableRenderView#27ec8), HitTestEntry<HitTestTarget>#661a2(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      appuyer (file:///C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart:38:16)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart:105:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#7      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+00:14 +17: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: au démarrage, la session longue est renouvelée par rotation du jeton
+00:14 +18: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: session longue révoquée ou expirée : retour à la connexion
+00:14 +19: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/auth_screen_test.dart: validatePin applique la même règle que l’API
+00:15 +20: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/theme_test.dart: reprend la charte du portail web : action orange, identité turquoise, Poppins
+00:15 +21: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/theme_test.dart: contrastes des textes (WCAG ≥ 4,5:1) thème clair
+00:15 +22: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/theme_test.dart: contrastes des textes (WCAG ≥ 4,5:1) thème sombre
+00:15 +23: C:/Users/HP/Documents/D_DATA/DOCUMENTS/E221/Memoire/yay360-mobile/test/theme_test.dart: switches between light and dark themes from the sign-in page
+00:23 +24: All tests passed!
+Couverture lignes : 973 / 2122 = 45.9 %

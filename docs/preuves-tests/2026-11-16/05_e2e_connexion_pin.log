@@ -1,0 +1,14 @@
+2026-11-16 23:42:02 UTC
+OK  | numéro sans PIN : code envoyé | HTTP 200, e-mail masqué a******@yay360.sn
+OK  | code lisible dans les journaux (mode développement) | 
+OK  | mauvais code refusé | Code incorrect. Essais restants : 4.
+OK  | bon code accepté | HTTP 200
+OK  | PIN trop simple refusé | Ce PIN est trop facile à deviner (chiffres identiques ou qui se suivent). Choisissez-en un autre.
+OK  | PIN défini, session longue ouverte | rôle FEMME_ENCEINTE
+OK  | jeton de PIN à usage unique | HTTP 401
+OK  | reconnexion : le PIN est demandé, aucun e-mail | 
+OK  | mauvais PIN refusé (message générique) | Numéro ou PIN incorrect. Après plusieurs échecs, réessayez dans quelques minutes ou utilisez « PIN oublié ».
+OK  | téléphone + PIN : connectée | 
+OK  | rester connectée : rotation du jeton | 
+OK  | réutilisation de l’ancien jeton refusée | 
+OK  | … et toute la session est fermée (jeton récent révoqué aussi) | 

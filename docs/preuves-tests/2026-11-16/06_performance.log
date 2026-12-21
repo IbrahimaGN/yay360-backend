@@ -1,0 +1,6 @@
+2026-11-16 23:42:08 UTC
+Plateforme Docker locale, 200 lectures séquentielles après 10 d'échauffement
+Médecin connecté ; 2 grossesses suivies ; dossier mesuré : id 2
+fiche grossesse        n=200  médiane   36.8 ms  p95   56.8 ms  max   92.4 ms  > 300 ms : 0
+plan des contacts      n=200  médiane   31.3 ms  p95   47.7 ms  max  136.5 ms  > 300 ms : 0
+évaluation du risque   n=200  médiane   30.9 ms  p95   45.1 ms  max   50.6 ms  > 300 ms : 0

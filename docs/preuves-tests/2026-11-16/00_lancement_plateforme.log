@@ -1,0 +1,25 @@
+Commande : docker compose up -d --build (dans yay360-backend)
+ Image yay360-backend-yay360-api Built 
+ Image yay360-backend-yay360-web Built 
+ Network yay360-backend_default Creating 
+ Network yay360-backend_default Creating 
+ Network yay360-backend_default Created 
+ Network yay360-backend_default Created 
+ Container yay360-db Creating 
+ Container yay360-db Created 
+ Container yay360-api Creating 
+ Container yay360-api Created 
+ Container yay360-web Creating 
+ Container yay360-web Created 
+ Container yay360-db Starting 
+ Container yay360-db Started 
+ Container yay360-db Waiting 
+ Container yay360-db Healthy 
+ Container yay360-api Starting 
+ Container yay360-api Started 
+ Container yay360-api Waiting 
+ Container yay360-api Healthy 
+ Container yay360-web Starting 
+ Container yay360-web Started 
+== Démarrage de l'API
+2026-11-16T23:37:25.721Z  INFO 1 --- [yay360-api] [           main] sn.yay360.api.YaY360Application          : Started YaY360Application in 30.372 seconds (process running for 32.048)
